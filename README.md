@@ -1,5 +1,7 @@
 # C 语言学习工作台（谭浩强《C程序设计》第六版 配套）
 
+[![在线试用](https://img.shields.io/badge/在线试用-立即开始-2f6bff?style=for-the-badge)](https://lisiyangl1.github.io/C-Programming-TanHaoqiang/)
+
 单文件、纯前端的 C 语言学习工作台，配套谭浩强《C程序设计》（第六版）章节内容，用于自学、复习与备考。无需安装，双击 `index.html` 即可使用，也可部署为静态网页。
 
 ## 项目背景与解决的问题
