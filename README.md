@@ -1,6 +1,6 @@
-# C 语言学习工作台（谭浩强《C程序设计》配套）
+# C 语言学习工作台（谭浩强《C程序设计》第六版 配套）
 
-单文件、纯前端的 C 语言学习工作台，配套谭浩强《C程序设计》（第五版）章节内容，用于自学、复习与备考。无需安装，双击 `index.html` 即可使用，也可部署为静态网页。
+单文件、纯前端的 C 语言学习工作台，配套谭浩强《C程序设计》（第六版）章节内容，用于自学、复习与备考。无需安装，双击 `index.html` 即可使用，也可部署为静态网页。
 
 ## 项目背景与解决的问题
 
@@ -40,7 +40,7 @@
 无依赖，纯 HTML/CSS/JavaScript 单文件。
 
 - **本地**：直接双击打开 `index.html`
-- **在线**：GitHub Pages 地址 `https://lisiyangl1.github.io/c-programming-workbench/`（发布后生成）
+- **在线**：GitHub Pages 地址 `https://lisiyangl1.github.io/C-Programming-TanHaoqiang/`（发布后生成）
 
 > 例题的「在线运行」通过 Wandbox API 实现，需要联网；若该服务不可用，可点「复制」把代码粘到 Dev-C++ / VS Code 中本地编译运行。
 
@@ -67,7 +67,7 @@ This is a C program.
 ## 目录结构
 
 ```
-c-programming-workbench/
+C-Programming-TanHaoqiang/
 ├── index.html   # 全部界面与逻辑（单文件）
 ├── README.md
 └── LICENSE
